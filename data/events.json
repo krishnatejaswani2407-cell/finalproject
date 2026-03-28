@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Tech Workshop",
+    "date": "2026-01-15",
+    "type": "event",
+    "seats": 5,
+    "registrations": []
+  },
+  {
+    "id": 2,
+    "title": "Project Meeting",
+    "date": "2026-02-10",
+    "type": "meeting",
+    "seats": 0,
+    "registrations": []
+  },
+  {
+    "id": 3,
+    "title": "Hackathon",
+    "date": "2026-03-28",
+    "type": "event",
+    "seats": 10,
+    "registrations": []
+  },
+  {
+    "id": 4,
+    "title": "Festival Celebration",
+    "date": "2026-04-05",
+    "type": "festival",
+    "seats": 0,
+    "registrations": []
+  },
+  {
+    "id": 5,
+    "title": "Guest Lecture",
+    "date": "2026-05-12",
+    "type": "event",
+    "seats": 8,
+    "registrations": []
+  },
+  {
+    "id": 6,
+    "title": "Team Meeting",
+    "date": "2026-06-20",
+    "type": "meeting",
+    "seats": 0,
+    "registrations": []
+  },
+  {
+    "id": 7,
+    "title": "Independence Day Event",
+    "date": "2026-08-15",
+    "type": "festival",
+    "seats": 0,
+    "registrations": []
+  },
+  {
+    "id": 8,
+    "title": "Coding Contest",
+    "date": "2026-09-10",
+    "type": "event",
+    "seats": 15,
+    "registrations": []
+  },
+  {
+    "id": 9,
+    "title": "Workshop on AI",
+    "date": "2026-10-18",
+    "type": "event",
+    "seats": 12,
+    "registrations": []
+  },
+  {
+    "id": 10,
+    "title": "Diwali Celebration",
+    "date": "2026-11-03",
+    "type": "festival",
+    "seats": 0,
+    "registrations": []
+  },
+  {
+    "id": 11,
+    "title": "Year End Meeting",
+    "date": "2026-12-20",
+    "type": "meeting",
+    "seats": 0,
+    "registrations": []
+  }
+]
