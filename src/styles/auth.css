@@ -1,0 +1,32 @@
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1506784365847-bbad939e9335")
+    no-repeat center center/cover;
+}
+
+.auth-box {
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
